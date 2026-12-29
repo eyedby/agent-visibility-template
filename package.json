@@ -37,20 +37,20 @@
 		}
 	},
 	"dependencies": {
-		"hono": "4.11.1",
+		"hono": "4.13.26",
 		"react": "19.2.1",
 		"react-dom": "19.2.1"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "1.15.3",
-		"@cloudflare/vitest-pool-workers": "0.11.1",
+		"@cloudflare/vite-plugin": "1.72.4",
+		"@cloudflare/vitest-pool-workers": "0.23.0",
 		"@cloudflare/workers-types": "^4.20260507.1",
 		"@types/react": "19.2.7",
 		"@types/react-dom": "19.2.3",
 		"@vitejs/plugin-react": "5.1.1",
 		"typescript": "5.9.3",
-		"vite": "^7.0.0",
-		"vitest": "3.2.4",
+		"vite": "^7.3.8",
+		"vitest": "5.1.2",
 		"wrangler": "4.88.0"
 	},
 	"private": true,
